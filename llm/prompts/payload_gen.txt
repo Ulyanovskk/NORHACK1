@@ -1,0 +1,8 @@
+Génère un payload spécifique pour la vulnérabilité suivante : {vuln_description}.
+Le payload doit être optimisé pour : {target_os} / {service}.
+Fournis :
+1. Le code du payload (Reverse shell, injection, etc.).
+2. La commande pour le lancer / injecter.
+3. Le listener recommandé (nc, metasploit, etc.).
+Reste minimaliste et efficace. Pas d'explications théoriques.
+Context: {context}

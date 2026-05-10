@@ -1,0 +1,8 @@
+Analyse cet output Nmap.
+Identifie :
+1. Les services critiques ou inhabituels.
+2. Les versions vulnérables connues.
+3. La surface d'attaque par port.
+Propose 3 commandes spécifiques pour approfondir (ex: nmap scripts, gobuster, searchsploit).
+Context: {context}
+Output: {output}

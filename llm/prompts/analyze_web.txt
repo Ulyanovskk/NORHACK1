@@ -1,0 +1,8 @@
+Analyse ces résultats de reconnaissance web (Gobuster/FFUF/Nikto).
+Identifie :
+1. Les fichiers sensibles (config, backup, logs).
+2. Les panneaux d'administration.
+3. Les structures d'URL suspectes (LFI, SQLi potential).
+Suggère des payloads de test ou des outils de fuzzing ciblés.
+Context: {context}
+Output: {output}

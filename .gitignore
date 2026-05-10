@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# NORHACK
+.env
+session.json
+logs/
+results/
+
+# OS
+.DS_Store
+Thumbs.db
